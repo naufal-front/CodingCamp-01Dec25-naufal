@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Muhammad Naufal Prastowo</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { background: #f8f8f8; color: #222; }
+    header { max-width: 1100px; margin: auto; padding: 30px 20px; display: flex; justify-content: space-between; align-items: center; }
+    .contact-btn { background: #6c5ce7; padding: 10px 20px; color: white; border-radius: 6px; text-decoration: none; }
+
+    /* Hero */
+    .hero { max-width: 1100px; margin: auto; padding: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px; align-items: center; }
+    .hero h1 { font-size: 40px; margin-bottom: 15px; }
+    .hero p { margin-bottom: 20px; opacity: 0.8; }
+    .hero .buttons a { padding: 10px 18px; border: 1px solid #333; border-radius: 6px; margin-right: 10px; text-decoration: none; color: #333; }
+    .hero .avatar { background: linear-gradient(135deg, #e1e2ff, #f3e9ff); border-radius: 20px; padding: 50px; text-align: center; }
+    .avatar-circle { width: 120px; height: 120px; background: #6c5ce7; margin: auto; border-radius: 50%; margin-bottom: 15px; }
+
+    /* Section */
+    section { max-width: 1100px; margin: auto; padding: 50px 20px; }
+    h2 { font-size: 28px; margin-bottom: 20px; }
+    p { opacity: 0.85; line-height: 1.6; }
+
+    /* Projects */
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .project-card { background: white; padding: 20px; border-radius: 16px; border: 1px solid #ddd; }
+    .project-card h3 { margin-bottom: 10px; font-size: 20px; }
+    .project-card p { margin-bottom: 10px; }
+    .tags span { font-size: 12px; border: 1px solid #aaa; padding: 4px 8px; border-radius: 20px; margin-right: 6px; opacity: 0.7; }
+
+    /* Contact */
+    form input, form textarea { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; margin-bottom: 15px; }
+    form button { padding: 10px 20px; background: #6c5ce7; border: none; border-radius: 6px; color: white; cursor: pointer; }
+
+    footer { text-align: center; padding: 30px; opacity: 0.7; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div>
+      <h1> Muhammad Naufal Prastowo</h1>
+      <p>Frontend Developer · UI/UX Enthusiast</p>
+    </div>
+    <a href="#contact" class="contact-btn">Contact</a>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div>
+      <h1>Hi — I'm <span style="color:#6c5ce7">Muhammad Naufal Prastowo</span>.</h1>
+      <p>Saya membuat website yang cepat, responsif, dan desain yang rapi.
+        Fokus pada HTML, CSS, JavaScript, dan UI/UX.</p>
+      <div class="buttons">
+        <a href="#projects">My Work</a> 
+      </div>
+    </div>
+
+  <!-- About -->
+  <section>
+    <h2>About Me</h2>
+    <p>Saya seorang web developer yang berfokus pada pembuatan antarmuka modern dan bersih.
+      Saya menyukai hal-hal detail seperti tipografi, spacing, dan user experience.
+      Saat tidak coding, saya suka membuat sketsa UI atau belajar pattern desain baru.</p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Selected Projects</h2>
+    <div class="projects">
+
+      <div class="project-card">
+        <h3>Project Alpha</h3>
+        <p>Dashboard responsif dengan realtime chart dan autentikasi.</p>
+        <div class="tags">
+          <span>HTML</span><span>CSS</span><span>JS</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3>Brand Site</h3>
+        <p>Website marketing yang cepat, SEO-optimized, dan ringan.</p>
+        <div class="tags">
+          <span>Landing Page</span><span>SEO</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3>Mobile App UI</h3>
+        <p>Prototype high‑fidelity untuk aplikasi mobile.</p>
+        <div class="tags">
+          <span>Figma</span><span>Prototype</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Ingin bekerja sama? Isi form di bawah atau email ke <b>prastowonaufal@gmail.com</b>.</p><br>
+
+    <form>
+      <input type="text" placeholder="Your name" />
+      <input type="email" placeholder="Your email" />
+      <textarea rows="5" placeholder="Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 Muhammad Naufal Prastowo — Portfolio
+  </footer>
+
+</body>
+</html>
